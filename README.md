@@ -1,0 +1,2 @@
+# string_compare
+embedded
